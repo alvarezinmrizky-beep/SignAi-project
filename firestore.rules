@@ -1,0 +1,59 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    match /users/{uid}/scan_history/{scanId} {
+      allow read, delete: if isOwner(uid);
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly([
+          'detected', 'topLabel', 'maxConfidence',
+          'imageWidth', 'imageHeight', 'results', 'createdAt'
+        ])
+        && request.resource.data.detected is bool
+        && request.resource.data.topLabel is string
+        && request.resource.data.maxConfidence is number
+        && request.resource.data.imageWidth is int
+        && request.resource.data.imageHeight is int
+        && request.resource.data.results is list
+        && request.resource.data.results.size() <= 20
+        && request.resource.data.createdAt == request.time;
+      allow update: if false;
+    }
+
+    match /users/{uid}/quiz_scores/{scoreId} {
+      allow read, delete: if isOwner(uid);
+      allow create: if isOwner(uid)
+        && request.resource.data.keys().hasOnly([
+          'correctCount', 'total', 'score', 'createdAt'
+        ])
+        && request.resource.data.correctCount is int
+        && request.resource.data.total is int
+        && request.resource.data.score is int
+        && request.resource.data.correctCount >= 0
+        && request.resource.data.total > 0
+        && request.resource.data.correctCount <= request.resource.data.total
+        && request.resource.data.score >= 0
+        && request.resource.data.score <= 100
+        && request.resource.data.createdAt == request.time;
+      allow update: if false;
+    }
+
+    // Dokumen katalog dan bank kuis hanya boleh dibaca oleh pengguna login.
+    // Penulisan dilakukan oleh pengelola melalui Firebase Admin SDK.
+    match /sign_catalog/{classId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    match /quiz_questions/{questionId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    // Semua path lain tertutup secara default.
+  }
+}

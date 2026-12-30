@@ -1,0 +1,61 @@
+{
+  "filename": "best.tflite",
+  "source": "metadata.json yang tertanam dalam file model",
+  "description": "Ultralytics YOLO11n model trained on /content/Indonesian-Traffic-Signs-1/data.yaml",
+  "ultralyticsVersion": "8.4.259",
+  "exportDate": "2026-12-26T06:23:17.060233+00:00",
+  "task": "detect",
+  "inputShape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "inputType": "float32",
+  "inputColor": "RGB",
+  "inputRange": [
+    0,
+    1
+  ],
+  "outputShape": [
+    1,
+    34,
+    8400
+  ],
+  "outputFormat": "xywh normalized + 30 class scores, no embedded NMS",
+  "classCount": 30,
+  "stride": 32,
+  "license": "AGPL-3.0 License (https://ultralytics.com/license)",
+  "classNames": [
+    "Balai Pertolongan Pertama",
+    "Banyak Anak-Anak",
+    "Dilarang Belok Kanan",
+    "Dilarang Berhenti",
+    "Dilarang Berjalan Terus",
+    "Dilarang Masuk",
+    "Dilarang Mendahului",
+    "Dilarang Parkir",
+    "Dilarang Putar Balik",
+    "Gereja",
+    "Hati-Hati",
+    "Jalur Penyebrangan",
+    "Lampu Lalu Lintas",
+    "Larangan Kecepatan - 30km-jam",
+    "Larangan Kecepatan - 40km-jam",
+    "Larangan Kendaraan MST - 10 Ton",
+    "Masjid",
+    "Pemberhentian Bus",
+    "Perintah Ikuti Bundaran",
+    "Perintah Jalur Sepeda",
+    "Perintah Lajur Kiri",
+    "Perintah Pilih Satu Jalur",
+    "Persimpangan 3 Prioritas",
+    "Persimpangan 3 Sisi Kanan Prioritas",
+    "Persimpangan 3 Sisi Kiri Prioritas",
+    "Persimpangan Empat",
+    "Putar Balik",
+    "Rumah Sakit",
+    "SPBU",
+    "Tempat Parkir"
+  ]
+}

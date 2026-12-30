@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1067941260486",
+    "project_id": "sigai-project",
+    "storage_bucket": "sigai-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1067941260486:android:5d2bd9107767c360c1fbc7",
+        "android_client_info": {
+          "package_name": "com.example.signai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKVtsRXXIfHfXoxJ8i2CeL4saonKJ-n3A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

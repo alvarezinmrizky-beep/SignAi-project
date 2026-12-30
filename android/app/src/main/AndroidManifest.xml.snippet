@@ -1,0 +1,16 @@
+<!-- Gabungkan permission ini pada android/app/src/main/AndroidManifest.xml. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Opsional bila nanti memakai preview kamera langsung.
+         image_picker memakai intent kamera perangkat, sehingga izin CAMERA
+         biasanya tidak diperlukan untuk alur dasar aplikasi ini. -->
+    <!-- <uses-permission android:name="android.permission.CAMERA" /> -->
+
+    <application
+        android:label="SignAI"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <!-- Pertahankan deklarasi activity dan meta-data Flutter bawaan project. -->
+    </application>
+</manifest>

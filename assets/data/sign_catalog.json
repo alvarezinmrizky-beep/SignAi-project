@@ -1,0 +1,242 @@
+[
+  {
+    "classId": 0,
+    "name": "Balai Pertolongan Pertama",
+    "category": "Petunjuk",
+    "meaning": "Menunjukkan lokasi atau fasilitas pertolongan pertama yang dapat digunakan ketika seseorang membutuhkan bantuan awal.",
+    "recommendedAction": "Ikuti petunjuk menuju fasilitas tersebut. Bila terjadi keadaan darurat, utamakan keselamatan dan hubungi layanan darurat yang sesuai.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 1,
+    "name": "Banyak Anak-Anak",
+    "category": "Peringatan",
+    "meaning": "Memperingatkan pengemudi bahwa terdapat area yang sering dilalui anak-anak di sekitar jalan.",
+    "recommendedAction": "Kurangi kecepatan, tingkatkan kewaspadaan, dan bersiap berhenti apabila ada anak yang menyeberang.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 2,
+    "name": "Dilarang Belok Kanan",
+    "category": "Larangan",
+    "meaning": "Melarang kendaraan berbelok ke kanan pada lokasi yang dipasangi rambu.",
+    "recommendedAction": "Jangan mengambil arah kanan. Ikuti arah lain yang diizinkan dan perhatikan marka serta petunjuk jalan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 3,
+    "name": "Dilarang Berhenti",
+    "category": "Larangan",
+    "meaning": "Melarang kendaraan berhenti pada area yang diberi larangan tersebut.",
+    "recommendedAction": "Jangan berhenti di area larangan. Gunakan tempat berhenti yang diperbolehkan dan aman.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 4,
+    "name": "Dilarang Berjalan Terus",
+    "category": "Larangan",
+    "meaning": "Melarang kendaraan berjalan terus melewati arah atau jalur yang ditandai rambu.",
+    "recommendedAction": "Jangan meneruskan perjalanan ke arah tersebut. Patuhi rambu dan cari jalur alternatif yang diizinkan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 5,
+    "name": "Dilarang Masuk",
+    "category": "Larangan",
+    "meaning": "Melarang kendaraan memasuki jalan atau kawasan dari arah tempat rambu dipasang.",
+    "recommendedAction": "Jangan memasuki jalan dari arah tersebut. Perhatikan arah masuk lain yang diperbolehkan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 6,
+    "name": "Dilarang Mendahului",
+    "category": "Larangan",
+    "meaning": "Melarang pengemudi mendahului kendaraan lain pada ruas jalan yang diberi larangan.",
+    "recommendedAction": "Jangan mendahului kendaraan lain selama larangan berlaku. Jaga jarak aman dengan kendaraan di depan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 7,
+    "name": "Dilarang Parkir",
+    "category": "Larangan",
+    "meaning": "Melarang kendaraan memarkirkan kendaraan di area yang diberi rambu.",
+    "recommendedAction": "Jangan memarkir kendaraan di area tersebut. Cari tempat parkir yang ditandai atau diizinkan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 8,
+    "name": "Dilarang Putar Balik",
+    "category": "Larangan",
+    "meaning": "Melarang kendaraan melakukan gerakan putar balik pada lokasi yang diberi rambu.",
+    "recommendedAction": "Jangan melakukan putar balik di lokasi tersebut. Teruskan perjalanan dan gunakan tempat putar balik yang diizinkan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 9,
+    "name": "Gereja",
+    "category": "Petunjuk",
+    "meaning": "Menunjukkan arah atau lokasi tempat ibadah gereja.",
+    "recommendedAction": "Gunakan informasi lokasi untuk mengenali fasilitas di sekitar. Jangan berhenti atau berbelok mendadak hanya karena melihat rambu.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 10,
+    "name": "Hati-Hati",
+    "category": "Peringatan",
+    "meaning": "Memberi peringatan agar pengemudi lebih berhati-hati karena terdapat potensi kondisi atau bahaya tertentu di depan.",
+    "recommendedAction": "Kurangi kecepatan, amati kondisi jalan, dan bersiap menyesuaikan cara berkendara.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 11,
+    "name": "Jalur Penyebrangan",
+    "category": "Peringatan",
+    "meaning": "Menunjukkan lokasi jalur atau fasilitas penyeberangan pejalan kaki.",
+    "recommendedAction": "Perhatikan pejalan kaki, kurangi kecepatan, dan dahulukan keselamatan pengguna penyeberangan sesuai ketentuan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 12,
+    "name": "Lampu Lalu Lintas",
+    "category": "Peringatan",
+    "meaning": "Memperingatkan adanya alat pemberi isyarat lalu lintas atau lampu lalu lintas di depan.",
+    "recommendedAction": "Kurangi kecepatan dan amati lampu isyarat. Berhenti sesuai isyarat dan jangan menerobos lampu merah.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 13,
+    "name": "Larangan Kecepatan - 30km-jam",
+    "category": "Larangan",
+    "meaning": "Menetapkan batas kecepatan maksimum 30 km/jam pada ruas atau kawasan yang ditandai.",
+    "recommendedAction": "Jangan melampaui batas 30 km/jam. Sesuaikan kecepatan dengan kondisi lalu lintas dan cuaca.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 14,
+    "name": "Larangan Kecepatan - 40km-jam",
+    "category": "Larangan",
+    "meaning": "Menetapkan batas kecepatan maksimum 40 km/jam pada ruas atau kawasan yang ditandai.",
+    "recommendedAction": "Jangan melampaui batas 40 km/jam. Sesuaikan kecepatan dengan kondisi lalu lintas dan cuaca.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 15,
+    "name": "Larangan Kendaraan MST - 10 Ton",
+    "category": "Larangan",
+    "meaning": "Membatasi kendaraan berdasarkan Muatan Sumbu Terberat (MST) sampai 10 ton pada ruas yang ditandai.",
+    "recommendedAction": "Pastikan kendaraan memenuhi batas beban yang ditetapkan. Jangan melintas bila bobot atau konfigurasi kendaraan tidak sesuai.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 16,
+    "name": "Masjid",
+    "category": "Petunjuk",
+    "meaning": "Menunjukkan arah atau lokasi tempat ibadah masjid.",
+    "recommendedAction": "Gunakan informasi lokasi untuk mengenali fasilitas di sekitar dan tetap berkendara dengan tertib.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 17,
+    "name": "Pemberhentian Bus",
+    "category": "Petunjuk",
+    "meaning": "Menunjukkan lokasi pemberhentian atau halte bus.",
+    "recommendedAction": "Perhatikan kemungkinan bus berhenti dan penumpang naik atau turun. Jaga jarak serta jangan menghalangi area halte.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 18,
+    "name": "Perintah Ikuti Bundaran",
+    "category": "Perintah",
+    "meaning": "Memerintahkan pengemudi mengikuti arah pergerakan bundaran.",
+    "recommendedAction": "Ikuti arah yang ditunjukkan rambu, kurangi kecepatan sebelum memasuki bundaran, dan perhatikan prioritas kendaraan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 19,
+    "name": "Perintah Jalur Sepeda",
+    "category": "Perintah",
+    "meaning": "Menunjukkan jalur yang diperuntukkan bagi pesepeda atau memerintahkan penggunaan jalur sepeda sesuai penanda.",
+    "recommendedAction": "Perhatikan keberadaan pesepeda dan jangan menggunakan jalur khusus sepeda untuk kendaraan yang tidak diperbolehkan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 20,
+    "name": "Perintah Lajur Kiri",
+    "category": "Perintah",
+    "meaning": "Memerintahkan pengemudi mengikuti arah atau lajur kiri pada lokasi yang diberi rambu.",
+    "recommendedAction": "Ikuti lajur kiri sesuai arah rambu dan periksa kendaraan lain sebelum berpindah lajur.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 21,
+    "name": "Perintah Pilih Satu Jalur",
+    "category": "Perintah",
+    "meaning": "Memberi petunjuk kepada pengemudi untuk memilih salah satu jalur sesuai arah yang diperbolehkan.",
+    "recommendedAction": "Pilih jalur yang sesuai dengan tujuan sebelum mencapai titik percabangan. Hindari berpindah jalur secara mendadak.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 22,
+    "name": "Persimpangan 3 Prioritas",
+    "category": "Peringatan",
+    "meaning": "Memperingatkan adanya persimpangan tiga dengan kondisi prioritas yang perlu diperhatikan pengemudi.",
+    "recommendedAction": "Kurangi kecepatan dan amati kendaraan dari cabang persimpangan. Ikuti aturan prioritas dan rambu yang ada.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 23,
+    "name": "Persimpangan 3 Sisi Kanan Prioritas",
+    "category": "Peringatan",
+    "meaning": "Memperingatkan adanya persimpangan tiga dengan cabang dari sisi kanan dan pengaturan prioritas tertentu.",
+    "recommendedAction": "Kurangi kecepatan, amati kendaraan dari sisi kanan, dan ikuti ketentuan prioritas di persimpangan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 24,
+    "name": "Persimpangan 3 Sisi Kiri Prioritas",
+    "category": "Peringatan",
+    "meaning": "Memperingatkan adanya persimpangan tiga dengan cabang dari sisi kiri dan pengaturan prioritas tertentu.",
+    "recommendedAction": "Kurangi kecepatan, amati kendaraan dari sisi kiri, dan ikuti ketentuan prioritas di persimpangan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 25,
+    "name": "Persimpangan Empat",
+    "category": "Peringatan",
+    "meaning": "Memperingatkan adanya persimpangan empat arah di depan.",
+    "recommendedAction": "Kurangi kecepatan, perhatikan kendaraan dari seluruh arah, dan ikuti rambu atau aturan prioritas yang berlaku.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 26,
+    "name": "Putar Balik",
+    "category": "Perintah",
+    "meaning": "Menunjukkan arah atau gerakan putar balik yang diperbolehkan atau harus diikuti pada lokasi tersebut.",
+    "recommendedAction": "Lakukan putar balik hanya pada titik yang ditentukan, setelah memastikan kondisi aman dan mengikuti arah rambu.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 27,
+    "name": "Rumah Sakit",
+    "category": "Petunjuk",
+    "meaning": "Menunjukkan arah atau lokasi rumah sakit atau fasilitas layanan kesehatan.",
+    "recommendedAction": "Ikuti petunjuk menuju fasilitas kesehatan bila diperlukan. Jangan berhenti mendadak di badan jalan.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 28,
+    "name": "SPBU",
+    "category": "Petunjuk",
+    "meaning": "Menunjukkan lokasi Stasiun Pengisian Bahan Bakar Umum (SPBU).",
+    "recommendedAction": "Gunakan petunjuk untuk mencari tempat pengisian bahan bakar. Masuk dan keluar SPBU dengan memperhatikan arus lalu lintas.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  },
+  {
+    "classId": 29,
+    "name": "Tempat Parkir",
+    "category": "Petunjuk",
+    "meaning": "Menunjukkan lokasi atau area parkir kendaraan.",
+    "recommendedAction": "Gunakan area parkir yang ditunjukkan dan parkir sesuai marka serta petunjuk di lokasi.",
+    "quizPrompt": "Perhatikan Gambar diatas. Apa nama rambu tersebut?"
+  }
+]
